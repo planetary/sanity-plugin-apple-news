@@ -1,6 +1,6 @@
 # sanity-plugin-apple-news
 
-> This is a **Sanity Studio v3** plugin.
+> This is a **Sanity Studio v6 and v7** plugin.
 
 Generate Apple News JSON directly from within [Sanity CMS](https://www.sanity.io).
 

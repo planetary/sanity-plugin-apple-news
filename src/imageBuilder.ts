@@ -1,4 +1,4 @@
-import imageUrlBuilder from '@sanity/image-url'
+import {createImageUrlBuilder} from '@sanity/image-url'
 import {ImageUrlBuilder} from 'sanity'
 
 export const imgBuilder = ({
@@ -8,7 +8,7 @@ export const imgBuilder = ({
   projectId: string
   dataset: string
 }): ImageUrlBuilder =>
-  imageUrlBuilder({
+  createImageUrlBuilder({
     projectId,
     dataset,
   })
